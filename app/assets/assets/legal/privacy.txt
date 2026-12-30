@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated December 30, 2026.
+Last updated December 31, 2026.
 
 ViBE is made by Eleah Joy Melchor in the Philippines. This says what we collect, why, and what you can do about it. We don't sell your data, show ads or track you in other apps.
 
@@ -11,9 +11,10 @@ ViBE is made by Eleah Joy Melchor in the Philippines. This says what we collect,
 - Your friends, friend requests, and who you blocked
 - Your taras, which are your invites and favors: the words, time, and the place you picked
 - Taras you joined or asked to join, your notes, and whether the host said you came
+- Events you starred, which only you can see
 - Your messages, moments and photos
 - Your notifications, and whether you're up for something today
-- Reports you send, or that are about you
+- Reports you send, or that are about you, with a copy of what was reported
 
 We use this to run the app, keep people safe, and fix problems.
 
