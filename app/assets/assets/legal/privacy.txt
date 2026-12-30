@@ -1,0 +1,66 @@
+# Privacy policy
+
+Last updated December 30, 2026.
+
+ViBE is made by Eleah Joy Melchor in the Philippines. This says what we collect, why, and what you can do about it. We don't sell your data, show ads or track you in other apps.
+
+## What we keep
+
+- Your account: email, password (scrambled, so we can't read it), and when you agreed to the terms
+- Your profile: name, username, character, area and what you're up for
+- Your friends, friend requests, and who you blocked
+- Your taras, which are your invites and favors: the words, time, and the place you picked
+- Taras you joined or asked to join, your notes, and whether the host said you came
+- Your messages, moments and photos
+- Your notifications, and whether you're up for something today
+- Reports you send, or that are about you
+
+We use this to run the app, keep people safe, and fix problems.
+
+## Your location
+
+Your live location stays on your phone, or in your browser if you use ViBE on the web. We never save it or show it to anyone. If you allow it, the app uses it to center the map and guess how long a walk is.
+
+A tara shows the spot you picked for it, not where you are.
+
+## Photos
+
+The app makes photos smaller and removes hidden details, like where they were taken, before sending them. Every photo is checked for nudity, violence and other harmful content before anyone else can see it. If it doesn't pass, it's deleted.
+
+## Who sees what
+
+- Your friends see your profile, the taras you share with them, and when you're up for something.
+- Friends of friends see your profile, and the taras you open to them.
+- Someone who types your whole username or friend code sees your name, character, username and what you're up for.
+- People in a tara see its chat and who's in.
+- When you ask to join a tara, the host sees your note, the friends you share, and how often you've shown up.
+- You pick who sees each moment: your crowd, your friends, or everyone on ViBE.
+- We run the database, so we're able to see what's in it. We only look at what people post when it's reported, when you ask for help, or to fix a problem.
+
+## Companies that help us
+
+- Supabase stores the app's data and photos and handles sign-in.
+- Microsoft Azure checks photos before they're posted. It gets the photo, but not your name or account.
+- OpenFreeMap sends the map. It gets your internet address and the part of the map you're looking at.
+- Photon, by Komoot, searches for places. It gets your internet address, your search words, and roughly where the map is. When you drop a pin, it gets that spot so it can name it.
+- Google Maps opens only if you tap Directions. Google's own policy applies there.
+
+Some of them may store data outside the Philippines. We may also share data if the law requires it.
+
+## How long we keep it
+
+We keep your data until you delete it or your account. Deleting your account removes your profile, taras, messages, moments, photos and friends. Copies in backups can last a little longer. We may keep reports, because they help us keep people safe.
+
+## Your rights
+
+Under the Data Privacy Act of 2012, you can ask to see, fix, get a copy of, or delete your data, or object to how we use it. Email us and we'll help. You can also complain to the National Privacy Commission.
+
+You can turn off location, camera, photos or notifications in your phone's settings any time.
+
+## Children
+
+ViBE is for people 18 and older. If you think someone younger has an account, email us and we'll remove it.
+
+## Changes and contact
+
+If we change something that matters, we'll tell you in the app. Questions? Email eleahbuilds@gmail.com.
