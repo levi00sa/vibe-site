@@ -128800,7 +128800,7 @@ break}a.am(t.R).f.hh(B.a6I)
 case 1:return A.u(q,r)}})
 return A.v($async$FB,r)},
 H(a){var s=null,r=this.c,q=t.p
-return A.fd(A.cT(!0,new A.ai(new A.a_(r,20,r,20),A.ic(B.IE,A.b([B.acF,A.ic(B.b9,A.b([A.c3(B.ad5,new A.aOT(a),s),A.c3(B.ad0,new A.aOU(a),s),A.c3(B.adp,new A.aOV(this,a),s)],q),B.by,0,8)],q),B.IF,0,24),s),B.H,!0,!1),B.n3,B.b_)}}
+return A.fd(A.cT(!0,new A.ai(new A.a_(r,20,r,20),A.ic(B.IE,A.b([B.ad2,A.ic(B.b9,A.b([A.c3(B.ad5,new A.aOT(a),s),A.c3(B.ad_,new A.aOU(a),s),A.c3(B.adp,new A.aOV(this,a),s)],q),B.by,0,8)],q),B.IF,0,24),s),B.H,!0,!1),B.n3,B.b_)}}
 A.aOT.prototype={
 $0(){return A.Ty(this.a,B.oZ)},
 $S:0}
@@ -128972,10 +128972,10 @@ $1(a){return this.a},
 $S:16}
 A.aXw.prototype={
 $2(a,b){var s=null,r=t.p,q=A.b([B.rD,B.dh,A.X("Save your\nseat.",s,s,s,A.V(a).ok.c,s,s,s),B.dh,new A.jU(s,s)],r),p=this.a
-q.push(A.Bq(B.acH,new A.aXu(p),this.b))
+q.push(A.Bq(B.acG,new A.aXu(p),this.b))
 q.push(A.c3(B.I5,new A.aXv(p),s))
 q.push(B.df)
-q.push(B.acU)
+q.push(B.acT)
 return A.mc(new A.dP(new A.ah(0,1/0,b.d-12,1/0),A.aF(A.b([A.aF(q,B.S,B.i,B.j,0,B.m),B.a1d],r),B.S,B.eW,B.j,0,B.m),s),B.QX,s,B.a3)},
 $S:82}
 A.aXu.prototype={
@@ -129100,7 +129100,7 @@ $1(a){return this.a},
 $S:16}
 A.aIP.prototype={
 $2(a,b){var s=null,r=t.p,q=this.a
-return A.mc(new A.dP(new A.ah(0,1/0,b.d,1/0),A.aF(A.b([new A.ai(B.Qe,A.aF(A.b([A.b6C("assets/vibe_wordmark.png",B.bo,s,2,"vibe"),B.hn,B.acW,A.b7C(A.dc(A.b([A.dc(s,s,s,s,s,s,s,s,s,B.abb.aNa(B.C,1,0),"middle")],t.VO),s,s,s,s,s,s,s,s,s,"meet us in the "),B.HW,s)],r),B.R,B.i,B.j,0,B.m),s),A.aF(A.b([B.oL,B.m4,A.cR(B.acG,new A.aIN(q,a),s),A.c3(B.I5,new A.aIO(q,a),s),B.df],r),B.p,B.i,B.j,0,B.m)],r),B.S,B.eW,B.j,0,B.m),s),B.R3,s,B.a3)},
+return A.mc(new A.dP(new A.ah(0,1/0,b.d,1/0),A.aF(A.b([new A.ai(B.Qe,A.aF(A.b([A.b6C("assets/vibe_wordmark.png",B.bo,s,2,"vibe"),B.hn,B.acV,A.b7C(A.dc(A.b([A.dc(s,s,s,s,s,s,s,s,s,B.abb.aNa(B.C,1,0),"middle")],t.VO),s,s,s,s,s,s,s,s,s,"meet us in the "),B.HW,s)],r),B.R,B.i,B.j,0,B.m),s),A.aF(A.b([B.oL,B.m4,A.cR(B.acF,new A.aIN(q,a),s),A.c3(B.I5,new A.aIO(q,a),s),B.df],r),B.p,B.i,B.j,0,B.m)],r),B.S,B.eW,B.j,0,B.m),s),B.R3,s,B.a3)},
 $S:82}
 A.aIN.prototype={
 $0(){return this.a.a7Y(this.b,B.vm)},
@@ -129771,7 +129771,7 @@ j=m.gG()
 k.a=null
 i=j.a
 k.a=i
-n.push(new A.yK(i,"",A.b([A.c3(B.acI,new A.aPp(k,e),d)],s),d))}n.push(B.c9)
+n.push(new A.yK(i,"",A.b([A.c3(B.acH,new A.aPp(k,e),d)],s),d))}n.push(B.c9)
 B.b.K(o,n)}o.push(B.a41)
 if(p.length===0)o.push(B.adH)
 for(n=p.length,m=t.H,g=0;g<p.length;p.length===n||(0,A.o)(p),++g){l={}
@@ -130124,7 +130124,7 @@ A.N6.prototype={
 cX(a){return this.f!==a.f}}
 A.Fe.prototype={
 H(a){var s=t.p
-return A.aF(A.b([A.bbx(B.M,B.ab,B.H,B.p0,new A.aer(this),B.acT,this.c),A.ic(B.b9,A.b([A.c3(B.adF,new A.aes(a),null),A.c3(B.adC,new A.aet(a),null)],s),B.by,0,0),B.cx],s),B.R,B.i,B.j,0,B.m)}}
+return A.aF(A.b([A.bbx(B.M,B.ab,B.H,B.p0,new A.aer(this),B.acS,this.c),A.ic(B.b9,A.b([A.c3(B.adF,new A.aes(a),null),A.c3(B.adC,new A.aet(a),null)],s),B.by,0,0),B.cx],s),B.R,B.i,B.j,0,B.m)}}
 A.aer.prototype={
 $1(a){return this.a.d.$1(a===!0)},
 $S:144}
@@ -130949,7 +130949,7 @@ break A}if(k.b===a2)i="Your "+(k.e===B.ag?"favor":"tara")
 else i=k.c
 i=B.b.ba(A.b([i,k.gyx()],n),", ")
 if(k.Q)h=B.Sr
-else if(k.ax)h=B.acV
+else if(k.ax)h=B.acU
 else{h=A.jQ(a,a,B.f4,B.cP,a,a,a)
 g=o?a:new A.aEo(a3,k)
 if(k.ay)f="Ask"
@@ -131134,7 +131134,7 @@ q=A.b([B.a1k,B.c8,i,B.cX,r,B.cx,new A.NF(p,n,new A.aJb(s),k),B.hn,B.a40,new A.NF
 i=s.a
 if(i.c.b===i.d&&j.length!==0){i=A.b([],m)
 for(r=j.length,p=s.e,o=0;o<j.length;j.length===r||(0,A.o)(j),++o){l=j[o]
-i.push(new A.a3_(l,!p.p(0,l.a),new A.aJd(s,l),k))}B.b.K(q,A.b([B.hn,B.a3S,B.ad_,B.df,A.ic(B.b9,i,B.by,10,14)],m))}i=A.bI(A.jd(q,B.o4,!1),1)
+i.push(new A.a3_(l,!p.p(0,l.a),new A.aJd(s,l),k))}B.b.K(q,A.b([B.hn,B.a3S,B.acZ,B.df,A.ic(B.b9,i,B.by,10,14)],m))}i=A.bI(A.jd(q,B.o4,!1),1)
 r=s.y
 q=s.x
 j=q?k:new A.aJe(s,j)
@@ -131273,7 +131273,7 @@ q.push(A.c3(A.X(o.b===m?"Delete":"Report",p,p,p,p,p,p,p),new A.aTr(this,m,a),p))
 q=A.bH(q,B.p,B.i,B.j,0,p,p)
 return A.ev(s,A.cT(!0,new A.ai(B.Qt,A.aF(A.b([q,B.c8,A.bI(A.er(n==null?A.hS(l,!0,180):A.agy(A.dN(24),new A.xc(B.h5,n,s,k+"'s photo at "+o.r,B.n4,p)),p,p),1),B.c8,A.X(o.r+", "+o.e.d,p,p,p,A.V(a).ok.f,p,p,p),B.cy,A.X(k,p,p,p,B.HV,p,p,p)],r),B.R,B.i,B.j,0,B.m),p),B.H,!0,!0),p,p,p)}}
 A.aTp.prototype={
-$1(a){return A.zp(A.b([A.c3(B.adn,new A.aTn(a),null),A.c3(B.acO,new A.aTo(a),null)],t.p),B.acZ,!1,B.ads)},
+$1(a){return A.zp(A.b([A.c3(B.adn,new A.aTn(a),null),A.c3(B.acN,new A.aTo(a),null)],t.p),B.acY,!1,B.ads)},
 $S:80}
 A.aTn.prototype={
 $0(){return A.bm(this.a,!1).ev(!1)},
@@ -131418,7 +131418,7 @@ o=t.p
 n=A.b([B.a1g,B.c9],o)
 m=b.c
 if(m!=null)B.b.K(n,A.b([A.X(A.xO(m),l,l,l,l,l,l,l),B.df,A.cR(B.dS,new A.aUb(s),l)],o))
-else if(!j&&r.ga_(k))B.b.K(n,A.b([B.m4,B.th,B.cX,B.acM],o))
+else if(!j&&r.ga_(k))B.b.K(n,A.b([B.m4,B.th,B.cX,B.acL],o))
 else{j=A.b([],o)
 for(r=J.at(q.a),m=new A.iP(r,q.b);m.n();)j.push(s.a4Z(r.gG(),!0))
 if(!q.ga_(0)&&!p.ga_(0))B.b.K(j,A.b([B.c8,B.a3W],o))
@@ -131554,7 +131554,7 @@ $2(a,b){var s,r,q,p,o=b.b
 if(o==null)o=B.wi
 s=A.b([B.a3T],t.p)
 r=J.a0(o)
-if(r.ga_(o))s.push(B.acJ)
+if(r.ga_(o))s.push(B.acI)
 for(r=r.gP(o),q=this.a;r.n();){p=r.gG()
 s.push(new A.Ls(p,p.c+", "+p.gyx(),new A.aUS(q,a,p),null,null))}return A.aF(s,B.S,B.i,B.j,0,B.m)},
 $S:915}
@@ -131761,7 +131761,7 @@ k=A.b([],f)
 for(r=0;r<6;++r){j=B.p1[r]
 p=i.d
 if(p===$)p=i.d=i.a.c
-k.push(new A.fv(j.c,j===p.c,new A.aUB(i,j),h))}return new A.nv(A.ev(h,A.aF(A.b([g,A.bI(A.jd(A.b([new A.Ay(new A.aEM(4,8,8,1,h),n,B.H,B.a3,!1,h,h,B.a_1,!0,h,s,B.a5,h,h,B.v,B.ax,h),B.hm,B.acX,B.cz,m,B.hm,B.acL,B.di,A.ic(B.b9,k,B.by,8,8)],f),B.cQ,!1),1),A.cT(!0,new A.ai(B.uG,A.cR(B.acE,new A.aUC(i,a),A.jQ(h,h,h,h,h,h,B.aH.fR(20))),h),B.H,!0,!1)],f),B.p,B.i,B.j,0,B.m),h,h,h),h)}}
+k.push(new A.fv(j.c,j===p.c,new A.aUB(i,j),h))}return new A.nv(A.ev(h,A.aF(A.b([g,A.bI(A.jd(A.b([new A.Ay(new A.aEM(4,8,8,1,h),n,B.H,B.a3,!1,h,h,B.a_1,!0,h,s,B.a5,h,h,B.v,B.ax,h),B.hm,B.acW,B.cz,m,B.hm,B.acK,B.di,A.ic(B.b9,k,B.by,8,8)],f),B.cQ,!1),1),A.cT(!0,new A.ai(B.uG,A.cR(B.acE,new A.aUC(i,a),A.jQ(h,h,h,h,h,h,B.aH.fR(20))),h),B.H,!0,!1)],f),B.p,B.i,B.j,0,B.m),h,h,h),h)}}
 A.aUy.prototype={
 $0(){return A.bm(this.a,!1).d7()},
 $S:0}
@@ -131948,7 +131948,7 @@ a2d(){var s,r,q=t.p,p=A.b([],q)
 if(J.lo(this.gdW().f)){s=A.b([],q)
 for(r=J.at(this.gdW().f);r.n();)s.push(new A.a3y(r.gG(),null))
 B.b.K(p,A.b([B.a3X,A.ic(B.b9,s,B.by,8,8),B.cX],q))}return p},
-a2A(){var s=this,r=null,q=A.c3(B.acY,new A.aVB(s),r),p=A.c3(B.ack,s.gatr(),r),o=A.c3(B.adb,new A.aVC(s),r),n=A.c3(B.acs,new A.aVD(s),r),m=A.c3(B.I_,s.gaEz(),r),l=s.y,k=l?r:s.gaEy()
+a2A(){var s=this,r=null,q=A.c3(B.acX,new A.aVB(s),r),p=A.c3(B.ack,s.gatr(),r),o=A.c3(B.adb,new A.aVC(s),r),n=A.c3(B.acs,new A.aVD(s),r),m=A.c3(B.I_,s.gaEz(),r),l=s.y,k=l?r:s.gaEy()
 return A.b([q,p,o,n,m,A.c3(A.X(l?"Deleting your account":"Delete account",r,r,r,r,r,r,r),k,r)],t.p)},
 a69(){var s,r=this,q=r.e
 if(q===$){s=new A.p0().aWu(r.gdW().a)
@@ -131993,7 +131993,7 @@ A.aVn.prototype={
 $0(){return A.bm(this.a,!1).ev(!0)},
 $S:0}
 A.aVA.prototype={
-$1(a){return A.zp(A.b([A.c3(B.acQ,new A.aVy(a),null),A.c3(B.ad1,new A.aVz(a),null)],t.p),B.a44,!1,B.acP)},
+$1(a){return A.zp(A.b([A.c3(B.acP,new A.aVy(a),null),A.c3(B.ad0,new A.aVz(a),null)],t.p),B.a44,!1,B.acO)},
 $S:80}
 A.aVy.prototype={
 $0(){return A.bm(this.a,!1).ev(!1)},
@@ -132141,7 +132141,7 @@ return new A.nv(A.ev(s,A.cT(!1,A.vJ(new A.aKe(this),r,t.eX),B.H,!0,!0),s,s,s),s)
 A.aKe.prototype={
 $2(a,b){var s,r,q=null,p=b.b,o=b.c,n=t.p,m=A.b([new A.cV(B.cJ,q,q,A.dT(q,q,q,B.eG,q,q,new A.aKb(a),q,q,q,"Go back"),q),B.c8,A.X("blocked",q,q,q,A.V(a).ok.c,q,q,q),B.c9],n),l=o==null
 if(!l)B.b.K(m,A.b([A.X(A.aBE(o),q,q,q,q,q,q,q),B.df,A.cR(B.dS,new A.aKc(this.a),q)],n))
-else if(p!=null&&J.h2(p))m.push(B.acK)
+else if(p!=null&&J.h2(p))m.push(B.acJ)
 if(l){l=J.at(p==null?B.p6:p)
 s=this.a
 while(l.n()){r=l.gG()
@@ -132845,7 +132845,7 @@ s=this.a
 r=s.e
 r===$&&A.a()
 q=t.p
-return A.aF(A.b([new A.Lt(o,p,p),A.bI(A.i8(new A.aX2(s),p,r,t.bi),1),A.cT(!0,new A.ai(B.kw,A.aF(A.b([B.acN,B.cx,A.cR(B.HZ,new A.aX3(s,a,o),p)],q),B.S,B.i,B.j,0,B.m),p),B.H,!0,!1)],q),B.p,B.i,B.j,0,B.m)},
+return A.aF(A.b([new A.Lt(o,p,p),A.bI(A.i8(new A.aX2(s),p,r,t.bi),1),A.cT(!0,new A.ai(B.kw,A.aF(A.b([B.acM,B.cx,A.cR(B.HZ,new A.aX3(s,a,o),p)],q),B.S,B.i,B.j,0,B.m),p),B.H,!0,!1)],q),B.p,B.i,B.j,0,B.m)},
 $S:931}
 A.aX2.prototype={
 $2(a,b){var s=A.b([B.a4_],t.p)
@@ -133016,7 +133016,7 @@ B.b.K(r,A.b([A.X("You're not friends with "+p+" yet, so they get to say yes firs
 if(q)q="Ask to join"
 else q=a.e===B.ag?"I can help":"G!"
 r.push(A.cR(A.X(q,n,n,n,n,n,n,n),s,n))
-r.push(A.c3(B.acR,new A.aYd(o),n))
+r.push(A.c3(B.acQ,new A.aYd(o),n))
 return r}}
 A.aYn.prototype={
 $0(){return this.a.w=!0},
@@ -136802,8 +136802,8 @@ B.RB=new A.jR(B.dV,110,!0,!0,null)
 B.th=new A.mR(B.a2,null,null,B.RB,null)
 B.b0=new A.j9(600)
 B.hu=new A.E(!0,null,null,null,null,null,17,B.b0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.acS=new A.aJ("Your photo here",null,B.hu,null,null,null,null,null,null,null)
-B.LM=new A.mR(B.a2,null,null,B.acS,null)
+B.acR=new A.aJ("Your photo here",null,B.hu,null,null,null,null,null,null,null)
+B.LM=new A.mR(B.a2,null,null,B.acR,null)
 B.jT=new A.hN(0,"close")
 B.jU=new A.hN(1,"error")
 B.ne=new A.hN(2,"join")
@@ -139899,8 +139899,8 @@ B.a6F=new A.me(3,"hide")
 B.aiM=new A.me(4,"remove")
 B.a6G=new A.me(5,"timeout")
 B.a6H=new A.Ct(null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ad2=new A.aJ("Write to us at eleahbuilds@gmail.com.",null,null,null,null,null,null,null,null,null)
-B.a6I=new A.md(B.ad2,null,null,null,null,null,null,null,null,null,null,null,null,B.bh,!1,null,null,null,B.v,null)
+B.ad1=new A.aJ("Write to us at eleahbuilds@gmail.com.",null,null,null,null,null,null,null,null,null)
+B.a6I=new A.md(B.ad1,null,null,null,null,null,null,null,null,null,null,null,null,B.bh,!1,null,null,null,B.v,null)
 B.adD=new A.aJ("We couldn't open your maps app.",null,null,null,null,null,null,null,null,null)
 B.a6J=new A.md(B.adD,null,null,null,null,null,null,null,null,null,null,null,null,B.bh,!1,null,null,null,B.v,null)
 B.acA=new A.aJ("Copied. Now paste it in your GC.",null,null,null,null,null,null,null,null,null)
@@ -140345,32 +140345,32 @@ B.acC=new A.aJ("Add",null,null,null,null,null,null,null,null,null)
 B.acD=new A.aJ("See the map",null,null,null,null,null,null,null,null,null)
 B.acE=new A.aJ("THAT'S ME",null,null,null,null,null,null,null,null,null)
 B.I0=new A.aJ("TARA!",null,null,null,null,null,null,null,"New tara",null)
-B.acF=new A.aJ("Made in the Philippines by Eleah",null,B.qQ,null,null,null,null,null,null,null)
-B.acG=new A.aJ("See who's up for what",null,null,null,null,null,null,null,null,null)
-B.acH=new A.aJ("Continue with email",null,null,null,null,null,null,null,null,null)
-B.acI=new A.aJ("Cancel",null,null,null,null,null,null,null,null,null)
-B.acJ=new A.aJ("None yet. Yours could be the first.",null,B.aT,null,null,null,null,null,null,null)
-B.acK=new A.aJ("You haven't blocked anyone.",null,B.aT,null,null,null,null,null,null,null)
-B.acL=new A.aJ("Mood",null,B.dR,null,null,null,null,null,null,null)
-B.acM=new A.aJ("Nothing yet. We'll tell you when friends say tara or join you.",null,B.qO,B.b7,null,null,null,null,null,null)
-B.acN=new A.aJ("We'll let them know kindly if it's a no.",null,B.aT,B.b7,null,null,null,null,null,null)
-B.acO=new A.aJ("Delete",null,null,null,null,null,null,null,null,null)
-B.acP=new A.aJ("Need help?",null,null,null,null,null,null,null,null,null)
-B.acQ=new A.aJ("Close",null,null,null,null,null,null,null,null,null)
-B.acR=new A.aJ("Maybe later",null,null,null,null,null,null,null,null,null)
+B.acF=new A.aJ("See who's up for what",null,null,null,null,null,null,null,null,null)
+B.acG=new A.aJ("Continue with email",null,null,null,null,null,null,null,null,null)
+B.acH=new A.aJ("Cancel",null,null,null,null,null,null,null,null,null)
+B.acI=new A.aJ("None yet. Yours could be the first.",null,B.aT,null,null,null,null,null,null,null)
+B.acJ=new A.aJ("You haven't blocked anyone.",null,B.aT,null,null,null,null,null,null,null)
+B.acK=new A.aJ("Mood",null,B.dR,null,null,null,null,null,null,null)
+B.acL=new A.aJ("Nothing yet. We'll tell you when friends say tara or join you.",null,B.qO,B.b7,null,null,null,null,null,null)
+B.acM=new A.aJ("We'll let them know kindly if it's a no.",null,B.aT,B.b7,null,null,null,null,null,null)
+B.acN=new A.aJ("Delete",null,null,null,null,null,null,null,null,null)
+B.acO=new A.aJ("Need help?",null,null,null,null,null,null,null,null,null)
+B.acP=new A.aJ("Close",null,null,null,null,null,null,null,null,null)
+B.acQ=new A.aJ("Maybe later",null,null,null,null,null,null,null,null,null)
 B.mf=new A.aJ("Not now",null,null,null,null,null,null,null,null,null)
 B.a8K=new A.E(!0,null,null,null,null,null,15,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.acT=new A.aJ("I'm 18 or older and I agree to the terms and privacy policy. There's zero tolerance for abuse or harmful content.",null,B.a8K,null,null,null,null,null,null,null)
-B.acU=new A.aJ("We never show your live location to anyone.",null,B.aT,B.b7,null,null,null,null,null,null)
-B.acV=new A.aJ("Waiting",null,B.f6,null,null,null,null,null,null,null)
-B.acW=new A.aJ("find your crowd,",null,B.HW,null,null,null,null,null,null,null)
-B.acX=new A.aJ("Color",null,B.dR,null,null,null,null,null,null,null)
-B.acY=new A.aJ("Blocked people",null,null,null,null,null,null,null,null,null)
-B.acZ=new A.aJ("The photo goes too. You can't undo this.",null,null,null,null,null,null,null,null,null)
-B.ad_=new A.aJ("Tap anyone who didn't. Only you can say this, and other hosts see how often someone shows up.",null,B.aT,null,null,null,null,null,null,null)
-B.ad0=new A.aJ("Privacy",null,null,null,null,null,null,null,null,null)
-B.ad1=new A.aJ("Write an email",null,null,null,null,null,null,null,null,null)
+B.acS=new A.aJ("I'm 18 or older and I agree to the terms and privacy policy. There's zero tolerance for abuse or harmful content.",null,B.a8K,null,null,null,null,null,null,null)
+B.acT=new A.aJ("We never show your live location to anyone.",null,B.aT,B.b7,null,null,null,null,null,null)
+B.acU=new A.aJ("Waiting",null,B.f6,null,null,null,null,null,null,null)
+B.acV=new A.aJ("find your crowd,",null,B.HW,null,null,null,null,null,null,null)
+B.acW=new A.aJ("Color",null,B.dR,null,null,null,null,null,null,null)
+B.acX=new A.aJ("Blocked people",null,null,null,null,null,null,null,null,null)
+B.acY=new A.aJ("The photo goes too. You can't undo this.",null,null,null,null,null,null,null,null,null)
+B.acZ=new A.aJ("Tap anyone who didn't. Only you can say this, and other hosts see how often someone shows up.",null,B.aT,null,null,null,null,null,null,null)
+B.ad_=new A.aJ("Privacy",null,null,null,null,null,null,null,null,null)
+B.ad0=new A.aJ("Write an email",null,null,null,null,null,null,null,null,null)
 B.I1=new A.aJ("Log in",null,null,null,null,null,null,null,null,null)
+B.ad2=new A.aJ("Developed by Eleah",null,B.qQ,null,null,null,null,null,null,null)
 B.ad3=new A.aJ("Sign up",null,null,null,null,null,null,null,null,null)
 B.ad4=new A.aJ("Bring your barkada",null,null,null,null,null,null,null,null,null)
 B.ad5=new A.aJ("Terms",null,null,null,null,null,null,null,null,null)
