@@ -34,6 +34,27 @@
   <script>
     addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());
   </script>
+  <script>
+    // Safari on a Mac has its own events for pinching a trackpad, and zooms the
+    // whole page. This passes them on the way other browsers do, so the map
+    // zooms instead. Phones and iPads already send each finger.
+    if (window.GestureEvent && !navigator.maxTouchPoints) {
+      let last = 1;
+      addEventListener('gesturestart', (event) => {
+        event.preventDefault();
+        last = 1;
+      }, { passive: false });
+      addEventListener('gesturechange', (event) => {
+        event.preventDefault();
+        const deltaY = -200 * Math.log(event.scale / last);
+        last = event.scale;
+        event.target.dispatchEvent(new WheelEvent('wheel', {
+          deltaY, ctrlKey: true, bubbles: true, cancelable: true, composed: true,
+          clientX: event.clientX, clientY: event.clientY,
+        }));
+      }, { passive: false });
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
