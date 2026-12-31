@@ -7,7 +7,7 @@ ViBE is made by Eleah Joy Melchor in the Philippines. This says what we collect,
 ## What we keep
 
 - Your account: email, password (scrambled, so we can't read it), and when you agreed to the terms
-- Your profile: name, username, character, area and what you're up for
+- Your profile: name, username, character, photo if you add one, area and what you're up for
 - Your friends, friend requests, and who you blocked
 - Your taras, which are your invites and favors: the words, time, and the place you picked
 - Taras you joined or asked to join, your notes, and whether the host said you came
@@ -32,6 +32,7 @@ The app makes photos smaller and removes hidden details, like where they were ta
 
 - Your friends see your profile, the taras you share with them, and when you're up for something.
 - Friends of friends see your profile, and the taras you open to them.
+- Your profile photo is only for people who can see your profile, and hosts you ask to join. Everyone else sees your character.
 - Someone who types your whole username or friend code sees your name, character, username and what you're up for.
 - People in a tara see its chat and who's in.
 - When you ask to join a tara, the host sees your note, the friends you share, and how often you've shown up.
