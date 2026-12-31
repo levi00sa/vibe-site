@@ -130420,7 +130420,7 @@ A.abn.prototype={
 F(a){var s,r,q,p,o,n,m=null,l=t.p,k=A.b([],l)
 for(s=A.YF(B.ZH,0,t.v8),r=J.at(s.a),s=s.b,q=new A.pq(r,s);q.n();){p=q.c
 p=p>=0?new A.a3(s+p,r.gH()):A.a_(A.cv())
-k.push(A.aJg(new A.hi(p.b,104,m,!0,m),new A.e(22*(1-p.a),0)))}o=A.b([B.am1,new A.uL("SEE WHO'S G","Friends join in one tap and get a group chat. Friends of friends ask you first.",A.by(k,B.o,B.h,B.ar,0,m,m),m),B.am2],t.Rb)
+k.push(A.aJg(new A.hi(p.b,104,m,!0,m),new A.e(22*(1-p.a),0)))}o=A.b([B.am2,new A.uL("G!","Friends join in one tap and get a group chat. Friends of friends ask you first.",A.by(k,B.o,B.h,B.ar,0,m,m),m),B.am1],t.Rb)
 k=this.c
 s=k?B.alS:m
 r=this.d
@@ -143247,13 +143247,13 @@ B.am_=new A.zf(B.aap,B.b5,B.hq,null,null)
 B.am0=new A.zf(B.R,B.b5,B.hq,null,null)
 B.hX=new A.aaE(0,"wheel")
 B.Jx=new A.aaE(1,"trackpad")
+B.So=new A.jn(B.dt,140,!0,!1,!0,null)
+B.am1=new A.uL("LET'S GO!","Get a reminder before it starts, then share how it went.",B.So,null)
 B.akz=new A.Oa("Beach walk later?",17,null)
 B.Sm=new A.jn(B.fi,120,!0,!1,!0,null)
 B.a_b=s([B.akz,B.Sm],t.p)
 B.Pj=new A.ft(B.Y,B.h,B.ar,B.o,null,B.l,null,8,B.a_b,null)
-B.am1=new A.uL("SAY TARA","Say what you're up for, where and when. It lands on the map for your friends.",B.Pj,null)
-B.So=new A.jn(B.dt,140,!0,!1,!0,null)
-B.am2=new A.uL("GO","Get a reminder before it starts, then share how it went.",B.So,null)
+B.am2=new A.uL("TARA?","Say what you're up for, where and when. It lands on the map for your friends.",B.Pj,null)
 B.fl=new A.Sj("")
 B.anf=new A.b_T(0,"material")
 B.am3=new A.abB(0,"material")
